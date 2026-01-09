@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS PRIME | Sigma E-Commerce</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Dynamic Background -->
+    <div class="bg-glow"></div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Nexus Prime</div>
+        <div class="nav-actions">
+            <div class="cart-btn-wrapper" onclick="toggleCart()">
+                <svg class="cart-icon" viewBox="0 0 24 24">
+                    <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+                </svg>
+                <div class="cart-count" id="cartCount">0</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Future Gear <br><span>Sigma Aesthetic</span></h1>
+            <p>Premium streetwear engineered for the digital elite. Stand out with dynamic colors and uncompromising quality.</p>
+            <button class="cta-btn" onclick="scrollToProducts()">Explore Collection</button>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section" id="shop">
+            <h2 class="section-title">Latest Drops</h2>
+            <div class="products-grid" id="productGrid">
+                <!-- Products injected via JS -->
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Footer Section -->
+<footer>
+    <div class="footer-top">
+        <!-- Brand Column -->
+        <div class="footer-col">
+            <div class="footer-logo">Nexus Prime</div>
+            <p class="footer-tagline">Engineered for the digital elite. We provide the future of streetwear today.</p>
+        </div>
+
+        <!-- Links Column 1 -->
+        <div class="footer-col">
+            <h4>Shop</h4>
+            <ul>
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">Best Sellers</a></li>
+                <li><a href="#">Accessories</a></li>
+                <li><a href="#">Sale</a></li>
+            </ul>
+        </div>
+
+        <!-- Links Column 2 -->
+        <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Order Status</a></li>
+                <li><a href="#">Shipping & Returns</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Socials Column -->
+        <div class="footer-col">
+            <h4>Connect</h4>
+            <div class="footer-col">
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter / X</a></li>
+                    <li><a href="#">Discord Server</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2023 Nexus Prime Inc. All rights reserved. Built by Sigma Dev.</p>
+    </div>
+</footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" onclick="toggleCart()">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items injected via JS -->
+            <p style="text-align:center; color: var(--text-muted); margin-top: 20px;">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+        </div>
+    </aside>
+
+   <script src="index.js"></script>
+</body>
+</html>
